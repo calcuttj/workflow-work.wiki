@@ -1,6 +1,6 @@
 ntuple_production.jobscript provides a justin jobscript that can run simple larsoft analysis modules on 1 or multiple input files.
 
-Within the justin job, ntuple_prod_utils.py is used to run the `lar` command and also to create metadata for the output files. The metadata from each output file can also be merged into a master file during an interactive session using the same script.
+Within the justin job, ntuple_prod_utils.py is used to run the `lar` command and also to create metadata for the output files.
 
 ## Setup
 First, tar up ntuple_prod_utils.py and upload to justin
