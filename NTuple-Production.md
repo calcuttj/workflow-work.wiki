@@ -19,6 +19,8 @@ ntuple_dir=`justin-cvmfs-upload ntuple.tar`
 
 ## Optional environment variables to pass to justin
 
+--env NEVENTS=[nevents] (The number of events to run through lar. Default is -1 [all available events])
+
 --env NFILES=[nfiles] (The [max] number of files which will be used requested from justin in each job. Default is 1. Note that justin can submit more jobs than there are input files, so the pool of available files could be exhausted before a job can actually request all files. This is not a problem, it just means that a given output file might be smaller than the rest.)
 
 --env PREFIX=[prefix] (The prefix to the output root file)
